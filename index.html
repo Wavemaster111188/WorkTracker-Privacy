@@ -1,414 +1,398 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="de">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2775.2">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Datenschutzerklärung für die iOS-App WorkTracker / Privacy Policy for the iOS app WorkTracker">
+    <title>WorkTracker – Datenschutz / Privacy</title>
+    <style>
+      html {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        -webkit-text-size-adjust: 100%;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: #fff;
+        margin: 0;
+        color: #333;
+        font-size: 15px;
+        font-weight: 300;
+      }
+
+      p {
+        margin: 5px 0;
+        line-height: 25px;
+      }
+
+      a {
+        text-decoration: none;
+        color: #888;
+      }
+
+      h1 {
+        font-size: 1.25rem;
+      }
+
+      /* ========================================== */
+      /* HEADER UND NAVIGATION */
+      header {
+        margin: 80px auto 30px;
+        max-width: 800px;
+        text-align: center;
+      }
+
+      nav {
+        margin-top: 45px;
+      }
+
+      nav ul {
+        padding: 0;
+        list-style: none;
+      }
+
+      nav ul li {
+        display: inline-block;
+        padding: 3px 20px;
+      }
+
+      /* ========================================== */
+      /* SPRACHUMSCHALTER (nur HTML/CSS) */
+      .lang-switch input {
+        position: absolute;
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .lang-switch label {
+        cursor: pointer;
+        color: #888;
+        font-weight: 400;
+        transition: color .5s ease;
+      }
+
+      .lang-switch label:hover,
+      .lang-switch input:checked + label {
+        color: #333;
+      }
+
+      .lang-switch input:checked + label {
+        text-decoration: underline;
+        text-decoration-color: #12a8b5;
+        text-underline-offset: 6px;
+      }
+
+      .lang-switch input:focus-visible + label {
+        outline: 2px solid #12a8b5;
+        outline-offset: 4px;
+      }
+
+      body:has(#lang-de:checked) .en,
+      body:has(#lang-en:checked) .de {
+        display: none;
+      }
+
+      /* ========================================== */
+      /* BEREICHE DER SEITE */
+      section {
+        margin: 0 auto;
+        padding-top: 20px;
+        text-align: center;
+      }
+
+      section:nth-of-type(even) {
+        background-color: #eef2f5;
+      }
+
+      .callout {
+        margin: 0 auto;
+        padding: 0 10px 30px;
+        max-width: 800px;
+      }
+
+      .callout a {
+        text-decoration: underline;
+      }
+
+      .callout a:hover {
+        color: #333;
+      }
+
+      .callout h2 {
+        font-weight: 300;
+        font-size: 30px;
+        text-align: center;
+      }
+
+      .secondary-heading {
+        margin-top: 30px;
+        font-weight: normal;
+        font-size: 15px;
+        color: #12a8b5;
+      }
+
+      .hr-small {
+        margin: -20px auto 30px;
+        width: 40px;
+        border: solid 1px #12a8b5;
+      }
+
+      .text-left {
+        text-align: left;
+      }
+
+      .text-center {
+        text-align: center;
+      }
+
+      .mt30 {
+        margin-top: 35px;
+      }
+
+      /* ========================================== */
+      /* FOOTER */
+      footer {
+        margin: 60px auto 0;
+        height: 100px;
+        text-align: center;
+        background: #333;
+        color: #7d7d7d;
+      }
+
+      .back-to-top-button {
+        position: relative;
+        top: -35px;
+        display: inline-block;
+        width: 70px;
+        height: 70px;
+        background: #12a8b5;
+        border-radius: 50%;
+        line-height: 70px;
+        text-align: center;
+        color: #fff;
+      }
+
+      .back-to-top-button span {
+        position: relative;
+        top: 5px;
+        font-size: 28px;
+        font-weight: bold;
+      }
+
+      footer .footer-copyright {
+        margin: -40px auto 0;
+        max-width: 800px;
+        text-align: left;
+        padding-left: 10px;
+      }
+    </style>
 </head>
 <body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="de"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="description" content="Datenschutzerklärung für die iOS-App WorkTracker / Privacy Policy for the iOS app WorkTracker"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;WorkTracker – Datenschutz / Privacy&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>html {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>-webkit-text-size-adjust: 100%;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>box-sizing: border-box;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>body {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>background: #fff;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>margin: 0;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>color: #333;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-size: 15px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-weight: 300;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>p {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>margin: 5px 0;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>line-height: 25px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>a {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-decoration: none;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>color: #888;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>h1 {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-size: 1.25rem;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>/* ========================================== */</p>
-<p class="p1"><span class="Apple-converted-space">      </span>/* HEADER UND NAVIGATION */</p>
-<p class="p1"><span class="Apple-converted-space">      </span>header {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>margin: 80px auto 30px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>max-width: 800px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-align: center;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>nav {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>margin-top: 45px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>nav ul {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>padding: 0;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>list-style: none;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>nav ul li {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>display: inline-block;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>padding: 3px 20px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>/* ========================================== */</p>
-<p class="p1"><span class="Apple-converted-space">      </span>/* SPRACHUMSCHALTER (nur HTML/CSS) */</p>
-<p class="p1"><span class="Apple-converted-space">      </span>.lang-switch input {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>position: absolute;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>opacity: 0;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>pointer-events: none;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.lang-switch label {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>cursor: pointer;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>color: #888;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-weight: 400;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>transition: color .5s ease;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.lang-switch label:hover,</p>
-<p class="p1"><span class="Apple-converted-space">      </span>.lang-switch input:checked + label {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>color: #333;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.lang-switch input:checked + label {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-decoration: underline;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-decoration-color: #12a8b5;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-underline-offset: 6px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.lang-switch input:focus-visible + label {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>outline: 2px solid #12a8b5;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>outline-offset: 4px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>body:has(#lang-de:checked) .en,</p>
-<p class="p1"><span class="Apple-converted-space">      </span>body:has(#lang-en:checked) .de {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>display: none;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>/* ========================================== */</p>
-<p class="p1"><span class="Apple-converted-space">      </span>/* BEREICHE DER SEITE */</p>
-<p class="p1"><span class="Apple-converted-space">      </span>section {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>margin: 0 auto;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>padding-top: 20px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-align: center;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>section:nth-of-type(even) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>background-color: #eef2f5;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.callout {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>margin: 0 auto;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>padding: 0 10px 30px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>max-width: 800px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.callout a {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-decoration: underline;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.callout a:hover {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>color: #333;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.callout h2 {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-weight: 300;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-size: 30px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-align: center;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.secondary-heading {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>margin-top: 30px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-weight: normal;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-size: 15px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>color: #12a8b5;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.hr-small {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>margin: -20px auto 30px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>width: 40px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>border: solid 1px #12a8b5;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.text-left {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-align: left;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.text-center {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-align: center;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.mt30 {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>margin-top: 35px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>/* ========================================== */</p>
-<p class="p1"><span class="Apple-converted-space">      </span>/* FOOTER */</p>
-<p class="p1"><span class="Apple-converted-space">      </span>footer {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>margin: 60px auto 0;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>height: 100px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-align: center;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>background: #333;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>color: #7d7d7d;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.back-to-top-button {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>position: relative;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>top: -35px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>display: inline-block;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>width: 70px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>height: 70px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>background: #12a8b5;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 50%;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>line-height: 70px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-align: center;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>color: #fff;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>.back-to-top-button span {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>position: relative;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>top: 5px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-size: 28px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>font-weight: bold;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>footer .footer-copyright {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>margin: -40px auto 0;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>max-width: 800px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>text-align: left;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>padding-left: 10px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body&gt;</p>
-<p class="p1">&lt;!-- ============================================================================================================================== --&gt;</p>
-<p class="p1">&lt;!-- HEADER --&gt;</p>
-<p class="p1">&lt;header id="header-start"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;WorkTracker&lt;/h1&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;nav&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;ul class="lang-switch"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="radio" name="lang" id="lang-de" checked&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;label for="lang-de" lang="de"&gt;DEUTSCH&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="radio" name="lang" id="lang-en"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;label for="lang-en" lang="en"&gt;ENGLISH&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/li&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/ul&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/nav&gt;</p>
-<p class="p1">&lt;/header&gt;</p>
-<p class="p1">&lt;!-- ============================================================================================================================== --&gt;</p>
-<p class="p1">&lt;!-- BLOCK 1: APP --&gt;</p>
-<p class="p1">&lt;section id="block-1"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="callout text-left"&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="de" lang="de"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2&gt;Datenschutz&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;hr class="hr-small"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Stand: Dezember 2026&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;KURZ GESAGT&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>WorkTracker sammelt keine Daten. Es gibt keine Werbung, kein Tracking,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>keine Analyse-Tools, keine Drittanbieter-SDKs und keine eigenen Server.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Ich als Entwickler habe keinen Zugriff auf deine Daten.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;WELCHE DATEN DIE APP SPEICHERT&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Die App speichert deine erfassten Arbeitszeiten, Tagesnotizen</p>
-<p class="p1"><span class="Apple-converted-space">                </span>(z.&amp;nbsp;B. Ferien, Feiertage, Krankheit) und deine Einstellungen.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Diese Daten liegen auf deinem Gerät.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;ICLOUD&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Wenn du auf deinem Gerät iCloud aktiviert hast, synchronisiert die App</p>
-<p class="p1"><span class="Apple-converted-space">                </span>deine Daten über deine private iCloud-Datenbank von Apple zwischen deinen</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Geräten. Dazu gehört auch die Startzeit einer laufenden Erfassung.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Die Daten liegen in deinem persönlichen iCloud-Konto. Ich kann sie weder</p>
-<p class="p1"><span class="Apple-converted-space">                </span>einsehen noch verändern. Es gilt die</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="https://www.apple.com/legal/privacy/" target="_blank"&gt;Datenschutzrichtlinie von Apple&lt;/a&gt;.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;AUTOMATISCHE BACKUPS&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Die App legt täglich ein Backup als Datei im Ordner „WorkTracker“ in deinem</p>
-<p class="p1"><span class="Apple-converted-space">                </span>iCloud Drive ab. Ohne iCloud landet das Backup lokal auf dem Gerät.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Du findest die Backups in der Dateien-App und kannst die Funktion in den</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Einstellungen der App ausschalten.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;MITTEILUNGEN&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Erinnerungen werden ausschliesslich lokal auf deinem Gerät geplant.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Die App fragt dafür um deine Erlaubnis, die du jederzeit in den</p>
-<p class="p1"><span class="Apple-converted-space">                </span>iOS-Einstellungen widerrufen kannst.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;SIRI UND KURZBEFEHLE&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Aktionen über Siri oder die Kurzbefehle-App werden lokal auf deinem Gerät</p>
-<p class="p1"><span class="Apple-converted-space">                </span>ausgeführt. Die App überträgt dabei keine Daten an mich.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;IMPORT&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Dateien, die du selbst zum Import auswählst, werden nur lokal auf deinem</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Gerät gelesen.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;DATEN LÖSCHEN&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Wenn du die App löschst, werden die Daten auf dem Gerät entfernt.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Die Daten in iCloud kannst du unter</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;em&gt;Einstellungen&amp;nbsp;› [Dein Name]&amp;nbsp;› iCloud&amp;nbsp;› Speicher verwalten&lt;/em&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>löschen. Backups löschst du in der Dateien-App.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="en" lang="en"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2&gt;Privacy&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;hr class="hr-small"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Last updated: December 2026&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;IN SHORT&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>WorkTracker does not collect any data. There are no ads, no tracking,</p>
-<p class="p1"><span class="Apple-converted-space">                </span>no analytics, no third-party SDKs and no servers of my own.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>As the developer, I have no access to your data.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;WHAT THE APP STORES&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>The app stores your tracked working hours, day annotations</p>
-<p class="p1"><span class="Apple-converted-space">                </span>(e.g. vacation, holidays, sick days) and your settings.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>This data is stored on your device.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;ICLOUD&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>If iCloud is enabled on your device, the app syncs your data between your</p>
-<p class="p1"><span class="Apple-converted-space">                </span>devices using your private iCloud database provided by Apple. This includes</p>
-<p class="p1"><span class="Apple-converted-space">                </span>the start time of a running session. The data is stored in your personal</p>
-<p class="p1"><span class="Apple-converted-space">                </span>iCloud account; I can neither view nor modify it. Apple’s</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="https://www.apple.com/legal/privacy/" target="_blank"&gt;Privacy Policy&lt;/a&gt; applies.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;AUTOMATIC BACKUPS&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>The app saves a daily backup file to the “WorkTracker” folder in your</p>
-<p class="p1"><span class="Apple-converted-space">                </span>iCloud Drive. Without iCloud, the backup is stored locally on the device.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>You can find the backups in the Files app and turn this feature off in the</p>
-<p class="p1"><span class="Apple-converted-space">                </span>app’s settings.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;NOTIFICATIONS&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Reminders are scheduled locally on your device only. The app asks for your</p>
-<p class="p1"><span class="Apple-converted-space">                </span>permission, which you can revoke at any time in the iOS Settings.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;SIRI AND SHORTCUTS&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Actions triggered via Siri or the Shortcuts app run locally on your device.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>No data is sent to me.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;IMPORT&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Files you choose to import are only read locally on your device.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="secondary-heading"&gt;DELETING YOUR DATA&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Deleting the app removes its data from your device. You can delete the</p>
-<p class="p1"><span class="Apple-converted-space">                </span>iCloud data under</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;em&gt;Settings&amp;nbsp;› [your name]&amp;nbsp;› iCloud&amp;nbsp;› Manage Storage&lt;/em&gt;.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Backups can be deleted in the Files app.</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1">&lt;/section&gt;</p>
-<p class="p1">&lt;!-- ============================================================================================================================== --&gt;</p>
-<p class="p1">&lt;!-- BLOCK 2: WEBSITE --&gt;</p>
-<p class="p1">&lt;section id="block-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="callout text-left"&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="de" lang="de"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2&gt;Diese Website&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;hr class="hr-small"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Beim Aufruf dieser Website speichert mein Hoster</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="https://www.united-domains.de" target="_blank"&gt;united-domains AG&lt;/a&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>aus Sicherheitsgründen die Zugriffe für maximal 14 Tage im Standard-Apache-Logformat:</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Zieldomain, IP-Adresse, Datum und Uhrzeit, Methode, Referrer (falls vorhanden) und Clientversion.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Spätestens nach 14 Tagen werden diese Daten gelöscht, ebenso allfällige Backups davon.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Die kurzzeitige Speicherung ist zur Wahrung der berechtigten Interessen des Verantwortlichen</p>
-<p class="p1"><span class="Apple-converted-space">                </span>und Dritter erforderlich (Art. 6 Abs. 1 lit. f DSGVO).</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="en" lang="en"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2&gt;This website&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;hr class="hr-small"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>When you visit this website, my hosting provider</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;a href="https://www.united-domains.de" target="_blank"&gt;united-domains AG&lt;/a&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>stores access data for security reasons for a maximum of 14 days in the standard Apache log format:</p>
-<p class="p1"><span class="Apple-converted-space">                </span>target domain, IP address, date and time, method, referrer (if any) and client version.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>This data, including any backups of it, is deleted after 14 days at the latest.</p>
-<p class="p1"><span class="Apple-converted-space">                </span>The short-term storage is necessary to protect the legitimate interests of the controller</p>
-<p class="p1"><span class="Apple-converted-space">                </span>and third parties (Art. 6(1)(f) GDPR).</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1">&lt;/section&gt;</p>
-<p class="p1">&lt;!-- ============================================================================================================================== --&gt;</p>
-<p class="p1">&lt;!-- BLOCK 3: KONTAKT --&gt;</p>
-<p class="p1">&lt;section id="block-3"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="callout text-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;&lt;span class="de" lang="de"&gt;Kontakt&lt;/span&gt;&lt;span class="en" lang="en"&gt;Contact&lt;/span&gt;&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;hr class="hr-small"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;Kevin Deffke&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="mt30"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="mailto:worktracker@waveforce.de"&gt;worktracker@waveforce.de&lt;/a&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1">&lt;/section&gt;</p>
-<p class="p1">&lt;!-- ============================================================================================================================== --&gt;</p>
-<p class="p1">&lt;!-- FOOTER --&gt;</p>
-<p class="p1">&lt;footer&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;a href="#header-start" class="back-to-top-button" aria-label="Nach oben / Back to top"&gt;&lt;span&gt;&amp;#94;&lt;/span&gt;&lt;/a&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="footer-copyright"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&amp;copy; 2026 Kevin Deffke</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1">&lt;/footer&gt;</p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+<!-- ============================================================================================================================== -->
+<!-- HEADER -->
+<header id="header-start">
+    <h1>WorkTracker</h1>
+    <nav>
+        <ul class="lang-switch">
+            <li>
+                <input type="radio" name="lang" id="lang-de" checked>
+                <label for="lang-de" lang="de">DEUTSCH</label>
+            </li>
+            <li>
+                <input type="radio" name="lang" id="lang-en">
+                <label for="lang-en" lang="en">ENGLISH</label>
+            </li>
+        </ul>
+    </nav>
+</header>
+<!-- ============================================================================================================================== -->
+<!-- BLOCK 1: APP -->
+<section id="block-1">
+    <div class="callout text-left">
+
+        <div class="de" lang="de">
+            <h2>Datenschutz</h2>
+            <hr class="hr-small">
+            <p>Stand: Dezember 2026</p>
+
+            <h3 class="secondary-heading">KURZ GESAGT</h3>
+            <p>
+                WorkTracker sammelt keine Daten. Es gibt keine Werbung, kein Tracking,
+                keine Analyse-Tools, keine Drittanbieter-SDKs und keine eigenen Server.
+                Ich als Entwickler habe keinen Zugriff auf deine Daten.
+            </p>
+
+            <h3 class="secondary-heading">WELCHE DATEN DIE APP SPEICHERT</h3>
+            <p>
+                Die App speichert deine erfassten Arbeitszeiten, Tagesnotizen
+                (z.&nbsp;B. Ferien, Feiertage, Krankheit) und deine Einstellungen.
+                Diese Daten liegen auf deinem Gerät.
+            </p>
+
+            <h3 class="secondary-heading">ICLOUD</h3>
+            <p>
+                Wenn du auf deinem Gerät iCloud aktiviert hast, synchronisiert die App
+                deine Daten über deine private iCloud-Datenbank von Apple zwischen deinen
+                Geräten. Dazu gehört auch die Startzeit einer laufenden Erfassung.
+                Die Daten liegen in deinem persönlichen iCloud-Konto. Ich kann sie weder
+                einsehen noch verändern. Es gilt die
+                <a href="https://www.apple.com/legal/privacy/" target="_blank">Datenschutzrichtlinie von Apple</a>.
+            </p>
+
+            <h3 class="secondary-heading">AUTOMATISCHE BACKUPS</h3>
+            <p>
+                Die App legt täglich ein Backup als Datei im Ordner „WorkTracker“ in deinem
+                iCloud Drive ab. Ohne iCloud landet das Backup lokal auf dem Gerät.
+                Du findest die Backups in der Dateien-App und kannst die Funktion in den
+                Einstellungen der App ausschalten.
+            </p>
+
+            <h3 class="secondary-heading">MITTEILUNGEN</h3>
+            <p>
+                Erinnerungen werden ausschliesslich lokal auf deinem Gerät geplant.
+                Die App fragt dafür um deine Erlaubnis, die du jederzeit in den
+                iOS-Einstellungen widerrufen kannst.
+            </p>
+
+            <h3 class="secondary-heading">SIRI UND KURZBEFEHLE</h3>
+            <p>
+                Aktionen über Siri oder die Kurzbefehle-App werden lokal auf deinem Gerät
+                ausgeführt. Die App überträgt dabei keine Daten an mich.
+            </p>
+
+            <h3 class="secondary-heading">IMPORT</h3>
+            <p>
+                Dateien, die du selbst zum Import auswählst, werden nur lokal auf deinem
+                Gerät gelesen.
+            </p>
+
+            <h3 class="secondary-heading">DATEN LÖSCHEN</h3>
+            <p>
+                Wenn du die App löschst, werden die Daten auf dem Gerät entfernt.
+                Die Daten in iCloud kannst du unter
+                <em>Einstellungen&nbsp;› [Dein Name]&nbsp;› iCloud&nbsp;› Speicher verwalten</em>
+                löschen. Backups löschst du in der Dateien-App.
+            </p>
+        </div>
+
+        <div class="en" lang="en">
+            <h2>Privacy</h2>
+            <hr class="hr-small">
+            <p>Last updated: December 2026</p>
+
+            <h3 class="secondary-heading">IN SHORT</h3>
+            <p>
+                WorkTracker does not collect any data. There are no ads, no tracking,
+                no analytics, no third-party SDKs and no servers of my own.
+                As the developer, I have no access to your data.
+            </p>
+
+            <h3 class="secondary-heading">WHAT THE APP STORES</h3>
+            <p>
+                The app stores your tracked working hours, day annotations
+                (e.g. vacation, holidays, sick days) and your settings.
+                This data is stored on your device.
+            </p>
+
+            <h3 class="secondary-heading">ICLOUD</h3>
+            <p>
+                If iCloud is enabled on your device, the app syncs your data between your
+                devices using your private iCloud database provided by Apple. This includes
+                the start time of a running session. The data is stored in your personal
+                iCloud account; I can neither view nor modify it. Apple’s
+                <a href="https://www.apple.com/legal/privacy/" target="_blank">Privacy Policy</a> applies.
+            </p>
+
+            <h3 class="secondary-heading">AUTOMATIC BACKUPS</h3>
+            <p>
+                The app saves a daily backup file to the “WorkTracker” folder in your
+                iCloud Drive. Without iCloud, the backup is stored locally on the device.
+                You can find the backups in the Files app and turn this feature off in the
+                app’s settings.
+            </p>
+
+            <h3 class="secondary-heading">NOTIFICATIONS</h3>
+            <p>
+                Reminders are scheduled locally on your device only. The app asks for your
+                permission, which you can revoke at any time in the iOS Settings.
+            </p>
+
+            <h3 class="secondary-heading">SIRI AND SHORTCUTS</h3>
+            <p>
+                Actions triggered via Siri or the Shortcuts app run locally on your device.
+                No data is sent to me.
+            </p>
+
+            <h3 class="secondary-heading">IMPORT</h3>
+            <p>
+                Files you choose to import are only read locally on your device.
+            </p>
+
+            <h3 class="secondary-heading">DELETING YOUR DATA</h3>
+            <p>
+                Deleting the app removes its data from your device. You can delete the
+                iCloud data under
+                <em>Settings&nbsp;› [your name]&nbsp;› iCloud&nbsp;› Manage Storage</em>.
+                Backups can be deleted in the Files app.
+            </p>
+        </div>
+
+    </div>
+</section>
+<!-- ============================================================================================================================== -->
+<!-- BLOCK 2: WEBSITE -->
+<section id="block-2">
+    <div class="callout text-left">
+
+        <div class="de" lang="de">
+            <h2>Diese Website</h2>
+            <hr class="hr-small">
+            <p>
+                Diese Website wird über GitHub Pages der GitHub, Inc. (USA) bereitgestellt.
+                Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie deine IP-Adresse,
+                um die Seite auszuliefern und die Sicherheit des Dienstes zu gewährleisten.
+                Ich selbst habe keinen Zugriff auf diese Daten. Die Verarbeitung erfolgt auf Grundlage
+                meines berechtigten Interesses an einer sicheren und zuverlässigen Bereitstellung
+                dieser Website (Art. 6 Abs. 1 lit. f DSGVO). Weitere Informationen findest du in der
+                <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank">Datenschutzerklärung von GitHub</a>.
+            </p>
+        </div>
+
+        <div class="en" lang="en">
+            <h2>This website</h2>
+            <hr class="hr-small">
+            <p>
+                This website is hosted on GitHub Pages, provided by GitHub, Inc. (USA).
+                When you visit it, GitHub processes technically necessary data such as your IP address
+                to deliver the page and to keep the service secure.
+                I have no access to this data. The processing is based on my legitimate interest
+                in providing this website securely and reliably (Art. 6(1)(f) GDPR).
+                For more information, see the
+                <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank">GitHub Privacy Statement</a>.
+            </p>
+        </div>
+
+    </div>
+</section>
+<!-- ============================================================================================================================== -->
+<!-- BLOCK 3: KONTAKT -->
+<section id="block-3">
+    <div class="callout text-center">
+        <h2><span class="de" lang="de">Kontakt</span><span class="en" lang="en">Contact</span></h2>
+        <hr class="hr-small">
+        <p>Kevin Deffke</p>
+        <p class="mt30">
+            <a href="mailto:worktracker@waveforce.de">worktracker@waveforce.de</a>
+        </p>
+    </div>
+</section>
+<!-- ============================================================================================================================== -->
+<!-- FOOTER -->
+<footer>
+    <a href="#header-start" class="back-to-top-button" aria-label="Nach oben / Back to top"><span>&#94;</span></a>
+    <div class="footer-copyright">
+        &copy; 2026 Kevin Deffke
+    </div>
+</footer>
 </body>
 </html>
